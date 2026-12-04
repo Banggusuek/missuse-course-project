@@ -1,0 +1,26 @@
+# MissUse Streamlit demo
+
+A hosted research-demonstration copy of the MISS U's Security Data Analysis team project, sourced from [8Magician8/MissUse](https://github.com/8Magician8/MissUse). It retains the team's frozen aggregate evidence and synthetic review workflow.
+
+
+This standalone copy provides a Community Cloud entrypoint at `deployment/app.py` with a dedicated dependency file. It presents the repository's verified aggregate research comparisons, enterprise requirements, and a synthetic investigation queue and response demonstration. The hosted entrypoint disables server-local file path input and individual illustrative SHAP case exports. No locally generated event bundles, participant CSVs, answer keys, model binaries, credentials, or private configuration are added.
+
+## Deploy
+
+A repository administrator can sign in at https://share.streamlit.io/ and authorize GitHub access to **Banggusuek/missuse-streamlit-demo**. Create an app using:
+
+- Repository: `Banggusuek/missuse-streamlit-demo`
+- Branch: `main`
+- Main file path: `deployment/app.py`
+- Python version: 3.12
+- App URL: choose an available slug, e.g. `missuse-cloud-decision`.
+
+The repository is private. Keep the source repository private. The app owner can choose the appropriate app-sharing policy (specific invited viewers or public app visibility) in Community Cloud after reviewing the hosted interface. See https://docs.streamlit.io/deploy/streamlit-community-cloud/share-your-app.
+
+The public-facing controls use committed aggregate tables and synthetic data; response actions are session-local simulations. The hosted demo makes no operational performance guarantee. To run the full local application with private frozen exports, use the established local workflow from the research branch and bind the server to 127.0.0.1.
+
+## Acceptance
+
+Open the generated HTTPS URL. Confirm all six views render, compare the four research cohorts and verify that unknown detection evidence remains unavailable, run the synthetic replay and inspect its results, and confirm that the SOC mock response flow uses synthetic context. Neither local file path input nor real frozen replay uploads should be available. Verify from a separate signed-out browser if public sharing is selected.
+
+
