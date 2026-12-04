@@ -23,4 +23,3 @@ The public-facing controls use committed aggregate tables and synthetic data; re
 
 Open the generated HTTPS URL. Confirm all six views render, compare the four research cohorts and verify that unknown detection evidence remains unavailable, run the synthetic replay and inspect its results, and confirm that the SOC mock response flow uses synthetic context. Neither local file path input nor real frozen replay uploads should be available. Verify from a separate signed-out browser if public sharing is selected.
 
-

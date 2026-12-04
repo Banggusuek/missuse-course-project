@@ -1,0 +1,5 @@
+fit_membership,group,positive_events,scenario_types,micro_mean_abs_contribution,macro_mean_abs_contribution
+Seen,Categorical context,552,2,16.6396639730594,17.771559789402275
+Seen,Numeric behavior,552,2,0.3806616643194253,0.43975485538017206
+Unseen,Categorical context,2033,8,5.641424537523514,8.072789459613194
+Unseen,Numeric behavior,2033,8,0.3912300920102723,0.823471345704779
