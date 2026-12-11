@@ -1,5 +1,0 @@
-unit,method,seed,training_rows,training_positives,validation_rows,validation_positives,train_ap,validation_ap
-event,Decision tree,42,15511,537,5191,4,0.9064647140808997,1.0
-event,Gradient boosting,42,15511,537,5191,4,0.9297667095829849,1.0
-window,Decision tree,42,1636,6,1415,1,0.18181818181818182,0.03125
-window,Gradient boosting,42,1636,6,1415,1,1.0,1.0

@@ -1,5 +1,0 @@
-unit,method,group,validation_rows,validation_positives,mean_abs_group_contribution,mean_signed_contribution,max_additivity_error
-event,E_LR_42,Categorical context,5191,4,2.569460302581501,-1.7041808307614377,1.0658141036401503e-14
-event,E_LR_42,Numeric behavior,5191,4,0.6875633615381554,-0.2624344166729948,1.0658141036401503e-14
-window,W5_full_LR_42,Categorical context,1415,1,0.3934595062056719,-0.06621983185275328,3.552713678800501e-15
-window,W5_full_LR_42,Numeric behavior,1415,1,2.0181047625113124,0.06189490981569669,3.552713678800501e-15
