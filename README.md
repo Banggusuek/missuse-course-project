@@ -1,6 +1,6 @@
 # MISS U's | Course assessment
 
-[Open the notebook on GitHub](MISSUSE_Final_Integrated.ipynb) · [Download the notebook](https://raw.githubusercontent.com/Banggusuek/missuse-streamlit-demo/course-assessment/MISSUSE_Final_Integrated.ipynb) · [AI use and representative interactions](AI_Use.md)
+[Open the notebook on GitHub](MISSUSE_Final_Integrated.ipynb) · [Download the notebook](https://raw.githubusercontent.com/Banggusuek/missuse-course-project/course-assessment/MISSUSE_Final_Integrated.ipynb) · [AI use and representative interactions](AI_Use.md)
 
 Open `MISSUSE_Final_Integrated.ipynb` and choose **Run All**. The notebook combines the research decisions, implementation, outputs and required supporting evidence. It verifies its embedded files and prepares them in a temporary directory when run.
 
@@ -27,10 +27,10 @@ Open the [public dashboard](https://missuse.streamlit.app/) to try the demo. The
 
 | Component | What it does |
 | --- | --- |
-| [Dashboard UI](https://github.com/Banggusuek/missuse-streamlit-demo/blob/cc8f6dbf4c7c9b6d9d95128a5adce71cd4378753/app.py) | Displays the research evidence and provides controls for the investigation demo. |
-| [Hosted entry point](https://github.com/Banggusuek/missuse-streamlit-demo/blob/cc8f6dbf4c7c9b6d9d95128a5adce71cd4378753/deployment/app.py) · [Dependencies](https://github.com/Banggusuek/missuse-streamlit-demo/blob/cc8f6dbf4c7c9b6d9d95128a5adce71cd4378753/deployment/requirements.txt) | Starts the app in hosted demo mode and specifies the Python packages. |
-| [Evidence data](https://github.com/Banggusuek/missuse-streamlit-demo/blob/cc8f6dbf4c7c9b6d9d95128a5adce71cd4378753/src/missuse/app_data.py) · [Replay](https://github.com/Banggusuek/missuse-streamlit-demo/blob/cc8f6dbf4c7c9b6d9d95128a5adce71cd4378753/src/missuse/app_simulation.py) | Reads aggregate results and simulates review on prepared demonstration data. |
-| [Decision rules](https://github.com/Banggusuek/missuse-streamlit-demo/blob/cc8f6dbf4c7c9b6d9d95128a5adce71cd4378753/src/missuse/decision.py) · [Analyst capacity](https://github.com/Banggusuek/missuse-streamlit-demo/blob/cc8f6dbf4c7c9b6d9d95128a5adce71cd4378753/src/missuse/operations.py) · [Review policy](https://github.com/Banggusuek/missuse-streamlit-demo/blob/cc8f6dbf4c7c9b6d9d95128a5adce71cd4378753/src/missuse/soc.py) | Applies enterprise requirements, models analyst workload and orders investigation leads. |
+| [Dashboard UI](https://github.com/Banggusuek/missuse-course-project/blob/cc8f6dbf4c7c9b6d9d95128a5adce71cd4378753/app.py) | Displays the research evidence and provides controls for the investigation demo. |
+| [Hosted entry point](https://github.com/Banggusuek/missuse-course-project/blob/cc8f6dbf4c7c9b6d9d95128a5adce71cd4378753/deployment/app.py) · [Dependencies](https://github.com/Banggusuek/missuse-course-project/blob/cc8f6dbf4c7c9b6d9d95128a5adce71cd4378753/deployment/requirements.txt) | Starts the app in hosted demo mode and specifies the Python packages. |
+| [Evidence data](https://github.com/Banggusuek/missuse-course-project/blob/cc8f6dbf4c7c9b6d9d95128a5adce71cd4378753/src/missuse/app_data.py) · [Replay](https://github.com/Banggusuek/missuse-course-project/blob/cc8f6dbf4c7c9b6d9d95128a5adce71cd4378753/src/missuse/app_simulation.py) | Reads aggregate results and simulates review on prepared demonstration data. |
+| [Decision rules](https://github.com/Banggusuek/missuse-course-project/blob/cc8f6dbf4c7c9b6d9d95128a5adce71cd4378753/src/missuse/decision.py) · [Analyst capacity](https://github.com/Banggusuek/missuse-course-project/blob/cc8f6dbf4c7c9b6d9d95128a5adce71cd4378753/src/missuse/operations.py) · [Review policy](https://github.com/Banggusuek/missuse-course-project/blob/cc8f6dbf4c7c9b6d9d95128a5adce71cd4378753/src/missuse/soc.py) | Applies enterprise requirements, models analyst workload and orders investigation leads. |
 
 ## Environment
 
