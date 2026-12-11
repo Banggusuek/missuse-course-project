@@ -1,6 +1,6 @@
 # MISS U's | Course assessment
 
-[Open the notebook on GitHub](MISSUSE_Final_Integrated.ipynb) · [Download the notebook](https://raw.githubusercontent.com/Banggusuek/missuse-course-project/course-assessment/MISSUSE_Final_Integrated.ipynb) · [AI use and representative interactions](AI_Use.md)
+[Open the notebook on GitHub](MISSUSE_Final_Integrated.ipynb) · [Download the notebook](https://raw.githubusercontent.com/Banggusuek/missuse-course-project/course-assessment/MISSUSE_Final_Integrated.ipynb) · AI use [English](AI_Use.md) · [한국어](AI_Use_KO.md)
 
 Open `MISSUSE_Final_Integrated.ipynb` and choose **Run All**. The notebook combines the research decisions, implementation, outputs and required supporting evidence. It verifies its embedded files and prepares them in a temporary directory when run.
 
@@ -8,6 +8,10 @@ Open `MISSUSE_Final_Integrated.ipynb` and choose **Run All**. The notebook combi
 
 - [GitHub source repository](https://github.com/8Magician8/MissUse) (private repository, access requires permission)
 - [Public Streamlit dashboard](https://missuse.streamlit.app/)
+
+## Public assessment repository
+
+We prepared this branch so the instructor could review the project without access to the private team repository. It brings together the integrated notebook, final reports, research decisions and feedback, and aggregate experiment results. The README links to the existing Streamlit demo and its source code. The AI-use statement explains how we selected and checked the files for public review. [English](AI_Use.md#preparing-the-public-assessment-repository) · [한국어](AI_Use_KO.md#공개-평가-저장소-정리)
 
 ## Reports and research evidence
 
