@@ -1,0 +1,3 @@
+method,events,eligible_events,windows,confirmed_windows,threshold_alerts,confirmed_threshold_hits,top5_alerts,confirmed_top5_hits,confirmed_top5_min,confirmed_top5_max,confirmed_top5_expected,confirmed_ranks,unknown_or_related_alerts
+W5_full_LR_42,6571,6239,423,2,74,2,22,0,0,0,0.0,59;63,72
+W5_count,6571,6239,423,2,100,2,22,2,2,2,2.0,2;13,98

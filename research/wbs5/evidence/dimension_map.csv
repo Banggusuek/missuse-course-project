@@ -1,0 +1,8 @@
+dimension,matrix_fields,evidence
+Cross-environment generalization,"cohort, label_basis, external_detection_truth",WBS3 stability and WBS4 feature/score drift
+Familiar/unfamiliar attack types,"scenario_count, macro_scenario_coverage, common_unfamiliar_types, common_unfamiliar_macro_coverage",Common types outside LR reference positive fit; WBS3 actual per-model fit membership
+Threshold stability,"policy, admitted_fraction, capacity_evicted",Frozen vs causal rolling vs capacity
+Detection coverage and latency,"confirmed_total, confirmed_reviewed, confirmed_coverage, coverage_within_60m, detection_latency_p95_minutes","Completed evidence, unconditional deadline coverage and conditional delay"
+Analyst investigation workload,"log_reduction_rate, analyst_minutes, available_analyst_minutes, unresolved_admitted_fraction, evicted_fraction, wait_p95_minutes",Cost and capacity simulation
+Relevant evidence prioritization,"evidence_order, reviewed_occurrences, review_capped_leads",Chronological vs frozen event-rule order; depth sensitivity
+Simple baseline comparison,"baseline_method, delta_confirmed_coverage, delta_analyst_minutes",Matched cohort/unit/policy/capacity/lateness/order

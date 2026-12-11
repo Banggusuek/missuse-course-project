@@ -1,0 +1,14 @@
+partition,scenario,records,routed,principals,start,end
+train,AnonymousS3Calls,18,6,1,2026-04-28 05:43:30+00:00,2026-04-28 05:43:36+00:00
+train,MassGetMultipleBuckets,519,471,3,2026-04-28 05:49:33+00:00,2026-04-28 05:59:31+00:00
+train,MassGetSingleBucket,4,4,1,2026-04-28 06:03:01+00:00,2026-04-28 06:03:07+00:00
+test,AnonymousS3Calls,17,5,1,2026-04-04 16:12:45+00:00,2026-04-04 16:12:51+00:00
+test,AnonymousS3PentestWeirdAPIs,25,0,0,2026-04-04 16:43:11+00:00,2026-04-04 16:43:22+00:00
+test,FullPersistenceCreationChain,10,10,1,2026-04-04 16:59:12+00:00,2026-04-04 16:59:30+00:00
+test,MassDeleteMultipleBuckets,510,501,1,2026-04-04 16:21:31+00:00,2026-04-04 16:23:23+00:00
+test,MassDeleteSingleBucket,302,301,1,2026-04-04 16:48:43+00:00,2026-04-04 16:49:38+00:00
+test,MassGetMultipleBuckets,535,503,2,2026-04-04 16:29:33+00:00,2026-04-04 16:39:32+00:00
+test,MassGetSingleBucket,123,121,1,2026-04-04 16:55:51+00:00,2026-04-04 16:56:14+00:00
+test,MassPutMultipleBuckets,542,520,2,2026-04-04 16:00:44+00:00,2026-04-04 16:10:42+00:00
+test,MassPutSingleBucket,520,511,3,2026-04-04 16:50:01+00:00,2026-04-04 16:52:43+00:00
+test,RootFederationTokenGeneration,1,1,1,2026-04-04 16:45:22+00:00,2026-04-04 16:45:22+00:00

@@ -1,0 +1,4 @@
+condition,participants,total_seconds,mean_seconds,median_seconds,opened,total_opens,flags,hits,benign_flags,unclear,positive_unclear,positive_skip,confirmed_or_unclear,potential_followup,history,raw,total_positives,selection_seconds,review_seconds
+manual,3,852.56,284.19,317.6481,33,54,7,2,5,7,3,4,5,14,22,12,9,320.82,520.93
+rule,3,1340.22,446.74,475.4933,33,60,7,3,4,6,4,2,7,13,31,11,9,309.38,1018.13
+assisted,3,1117.95,372.65,331.035,32,44,7,3,4,9,6,0,9,16,25,13,9,204.12,899.54

@@ -1,0 +1,7 @@
+method,feature,bots_oov_rate,bots_missing_rate
+W5_full_LR_42,service,0.2198581560283688,0.0
+W5_full_LR_42,identity,0.0,0.0
+W5_full_LR_42,client,0.0,0.0
+W5_full_LR_42,region,0.7446808510638298,0.0
+W5_full_LR_42,origin,0.004728132387706856,0.0
+W5_full_LR_42,event_type,0.009456264775413711,0.0

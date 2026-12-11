@@ -1,0 +1,19 @@
+cohort,method,admission,admitted,comparable,frozen_high_with_reference,frozen_high_below_relative_high,reference_scope
+ariel_test,H_LR,frozen,4636,4536,4536,4266,observed replay only; frozen band retained in guarded ordering
+ariel_test,H_LR,rolling,1133,1033,959,827,observed replay only; frozen band retained in guarded ordering
+ariel_test,H_rule_count,frozen,225,123,123,110,observed replay only; frozen band retained in guarded ordering
+ariel_test,H_rule_count,rolling,333,233,225,199,observed replay only; frozen band retained in guarded ordering
+ariel_test,W5_count,frozen,193,91,91,82,observed replay only; frozen band retained in guarded ordering
+ariel_test,W5_count,rolling,79,0,0,0,observed replay only; frozen band retained in guarded ordering
+bots,H_LR,frozen,5054,4954,4954,4633,observed replay only; frozen band retained in guarded ordering
+bots,H_LR,rolling,438,338,338,314,observed replay only; frozen band retained in guarded ordering
+bots,H_rule_count,frozen,106,6,6,6,observed replay only; frozen band retained in guarded ordering
+bots,H_rule_count,rolling,252,152,109,104,observed replay only; frozen band retained in guarded ordering
+bots,W5_count,frozen,100,0,0,0,observed replay only; frozen band retained in guarded ordering
+bots,W5_count,rolling,39,0,0,0,observed replay only; frozen band retained in guarded ordering
+witfoo_unique,H_LR,frozen,8978,8878,8878,8583,observed replay only; frozen band retained in guarded ordering
+witfoo_unique,H_LR,rolling,435,335,335,319,observed replay only; frozen band retained in guarded ordering
+witfoo_unique,H_rule_count,frozen,202,101,101,99,observed replay only; frozen band retained in guarded ordering
+witfoo_unique,H_rule_count,rolling,571,471,153,125,observed replay only; frozen band retained in guarded ordering
+witfoo_unique,W5_count,frozen,200,97,97,95,observed replay only; frozen band retained in guarded ordering
+witfoo_unique,W5_count,rolling,70,0,0,0,observed replay only; frozen band retained in guarded ordering

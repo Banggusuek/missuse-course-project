@@ -9,6 +9,18 @@ Open `MISSUSE_Final_Integrated.ipynb` and choose **Run All**. The notebook combi
 - [GitHub source repository](https://github.com/8Magician8/MissUse) (private repository, access requires permission)
 - [Public Streamlit dashboard](https://missuse.streamlit.app/)
 
+## Reports and research evidence
+
+| What to review | Where to start |
+| --- | --- |
+| Overall findings and limitations | [Final report in English](docs/final_report.md) · [한국어 최종 보고서](docs/final_report_KO.md) |
+| Why the design changed | [Data audit](docs/data_audit.md) · [Evaluation protocol](docs/experiment_protocol.md) · [Feedback and resulting revisions](docs/Feedback_Revision_EN.md) |
+| Results and supporting CSVs | [Evidence index by research stage](EVIDENCE.md) |
+| Investigation studies | [Human study](docs/WBS73_Human_Results_KO_EN.md) · [AI role-play study](docs/WBS73_Persona_Results_KO_EN.md) |
+| Streamlit walkthrough | [Dashboard user guide](STREAMLIT_USER_GUIDE.md) |
+
+The CSVs are archived research results and dataset summaries. Use the notebook to see which analyses it recalculates.
+
 ## Environment
 
 Use a Python 3.12 Jupyter kernel. Install these versions in the environment you select as the kernel:
@@ -33,5 +45,3 @@ The full 95-configuration benchmark and the full real-cohort replays are computa
 - **V3 and AI role-play rescoring** requires the authorized source records and organizer key. Set `MISSUSE_STUDY_DIR` to the directory described in Section 8. The notebook contains the evaluators and aggregate results. Individual records and the organizer key are kept separately.
 
 The setup cell prints `ROOT`, where the embedded modules, source data, archived results and checksum manifest can be inspected during the kernel session. The GitHub repository and Streamlit dashboard are supplemental project references. The public notebook runs its default analysis with the embedded materials. The course submission package provides the raw BOTS export for the instructor.
-
-[Public assessment branch](https://github.com/Banggusuek/missuse-streamlit-demo/tree/course-assessment)

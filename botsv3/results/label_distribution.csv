@@ -1,0 +1,6 @@
+﻿SecurityEventType,observed_count,reference_count,difference,observed_pct
+Confirmed attack,2,2,0,0.030436767615279258
+Related activity,644,644,0,9.80063917211992
+Misconfiguration,1,1,0,0.015218383807639629
+Unknown,5924,5924,0,90.15370567645716
+Verified benign,0,0,0,0.0

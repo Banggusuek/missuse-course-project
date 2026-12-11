@@ -1,0 +1,17 @@
+cohort,method,label_basis,confirmed_total,confirmed_reviewed,confirmed_coverage,analyst_minutes,wait_p95_minutes,unresolved_admitted_fraction,baseline_method,delta_analyst_minutes,delta_confirmed_coverage
+ariel_test,W5_count,Labeled exploratory benchmark,2585.0,106.0,0.0410058027079303,298.6666666666667,9.233333333333327,0.0,W5_count,0.0,0.0
+ariel_test,W5_full_LR_42,Labeled exploratory benchmark,2585.0,137.0,0.0529980657640232,170.16666666666666,1.2666666666666655,0.0,W5_count,-128.50000000000003,0.0119922630560929
+ariel_test,H_rule_count,Labeled exploratory benchmark,2585.0,112.0,0.0433268858800773,468.0,30.683333333333287,0.0,H_rule_count,0.0,0.0
+ariel_test,H_LR,Labeled exploratory benchmark,2585.0,263.0,0.1017408123791102,844.0,66.20083333333332,0.0,H_rule_count,376.0,0.0584139264990329
+bots,W5_count,Two confirmed positives; one incident,2.0,1.0,0.5,147.66666666666666,0.0,0.0,W5_count,0.0,0.0
+bots,W5_full_LR_42,Two confirmed positives; one incident,2.0,1.0,0.5,107.16666666666669,0.0,0.0,W5_count,-40.49999999999997,0.0
+bots,H_rule_count,Two confirmed positives; one incident,2.0,1.0,0.5,289.5,7.799999999999993,0.0,H_rule_count,0.0,0.0
+bots,H_LR,Two confirmed positives; one incident,2.0,1.0,0.5,366.5,29.73249999999999,0.0,H_rule_count,77.0,0.0
+witfoo_occurrences,W5_count,Unlabeled operational workload,,,,266.8333333333333,8.199999999999989,0.0,W5_count,0.0,
+witfoo_occurrences,W5_full_LR_42,Unlabeled operational workload,,,,232.16666666666663,18.5,0.0,W5_count,-34.666666666666686,
+witfoo_occurrences,H_rule_count,Unlabeled operational workload,,,,935.8333333333334,105.63487443606056,0.0,H_rule_count,0.0,
+witfoo_occurrences,H_LR,Unlabeled operational workload,,,,557.8333333333334,12.2383819937706,0.0,H_rule_count,-378.0,
+witfoo_unique,W5_count,Unlabeled operational workload,,,,261.1666666666667,5.399999999999996,0.0,W5_count,0.0,
+witfoo_unique,W5_full_LR_42,Unlabeled operational workload,,,,168.66666666666666,0.0,0.0,W5_count,-92.50000000000004,
+witfoo_unique,H_rule_count,Unlabeled operational workload,,,,595.0,8.802646674712499,0.0,H_rule_count,0.0,
+witfoo_unique,H_LR,Unlabeled operational workload,,,,418.1666666666667,7.682796980738638,0.0,H_rule_count,-176.83333333333331,

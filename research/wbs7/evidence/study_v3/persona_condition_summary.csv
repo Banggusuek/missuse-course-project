@@ -1,0 +1,4 @@
+condition,records,positives,negatives,positive_flags,negative_flags,positive_unclear,negative_unclear,positive_skip,negative_skip,flag_total,unclear_total,followup_total,flag_recall,flag_precision,followup_coverage,followup_precision
+manual,72,18,54,15,4,1,7,2,43,19,8,27,0.8333333333333334,0.7894736842105263,0.8888888888888888,0.5925925925925926
+rule,72,18,54,15,4,1,7,2,43,19,8,27,0.8333333333333334,0.7894736842105263,0.8888888888888888,0.5925925925925926
+assisted,72,18,54,15,5,1,5,2,44,20,6,26,0.8333333333333334,0.75,0.8888888888888888,0.6153846153846154
