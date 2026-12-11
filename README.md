@@ -21,6 +21,17 @@ Open `MISSUSE_Final_Integrated.ipynb` and choose **Run All**. The notebook combi
 
 The CSVs are archived research results and dataset summaries. Use the notebook to see which analyses it recalculates.
 
+## Streamlit source code
+
+Open the [public dashboard](https://missuse.streamlit.app/) to try the demo. These links show the source files at the version archived in the public demo repository.
+
+| Component | What it does |
+| --- | --- |
+| [Dashboard UI](https://github.com/Banggusuek/missuse-streamlit-demo/blob/cc8f6dbf4c7c9b6d9d95128a5adce71cd4378753/app.py) | Displays the research evidence and provides controls for the investigation demo. |
+| [Hosted entry point](https://github.com/Banggusuek/missuse-streamlit-demo/blob/cc8f6dbf4c7c9b6d9d95128a5adce71cd4378753/deployment/app.py) · [Dependencies](https://github.com/Banggusuek/missuse-streamlit-demo/blob/cc8f6dbf4c7c9b6d9d95128a5adce71cd4378753/deployment/requirements.txt) | Starts the app in hosted demo mode and specifies the Python packages. |
+| [Evidence data](https://github.com/Banggusuek/missuse-streamlit-demo/blob/cc8f6dbf4c7c9b6d9d95128a5adce71cd4378753/src/missuse/app_data.py) · [Replay](https://github.com/Banggusuek/missuse-streamlit-demo/blob/cc8f6dbf4c7c9b6d9d95128a5adce71cd4378753/src/missuse/app_simulation.py) | Reads aggregate results and simulates review on prepared demonstration data. |
+| [Decision rules](https://github.com/Banggusuek/missuse-streamlit-demo/blob/cc8f6dbf4c7c9b6d9d95128a5adce71cd4378753/src/missuse/decision.py) · [Analyst capacity](https://github.com/Banggusuek/missuse-streamlit-demo/blob/cc8f6dbf4c7c9b6d9d95128a5adce71cd4378753/src/missuse/operations.py) · [Review policy](https://github.com/Banggusuek/missuse-streamlit-demo/blob/cc8f6dbf4c7c9b6d9d95128a5adce71cd4378753/src/missuse/soc.py) | Applies enterprise requirements, models analyst workload and orders investigation leads. |
+
 ## Environment
 
 Use a Python 3.12 Jupyter kernel. Install these versions in the environment you select as the kernel:
