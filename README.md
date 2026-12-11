@@ -1,9 +1,13 @@
-# MissUse Streamlit demo
+# MISS U's | Security Data Analysis project
 
 A hosted research-demonstration copy of the MISS U's Security Data Analysis team project, sourced from [8Magician8/MissUse](https://github.com/8Magician8/MissUse). It retains the team's frozen aggregate evidence and synthetic review workflow.
 
 
 This standalone copy provides a Community Cloud entrypoint at `deployment/app.py` with a dedicated dependency file. It presents the repository's verified aggregate research comparisons, enterprise requirements, and a synthetic investigation queue and response demonstration. The hosted entrypoint disables server-local file path input and individual illustrative SHAP case exports. No locally generated event bundles, participant CSVs, answer keys, model binaries, credentials, or private configuration are added.
+
+## Course assessment
+
+Open the [assessment branch](https://github.com/Banggusuek/missuse-course-project/tree/course-assessment) for the integrated notebook, final report, AI-use statement and experiment results. The [public Streamlit dashboard](https://missuse.streamlit.app/) is the hosted demo. The [source code guide](https://github.com/Banggusuek/missuse-course-project/tree/course-assessment#streamlit-source-code) points to the dashboard entry point and its main modules.
 
 ## User guide
 
@@ -11,9 +15,9 @@ This standalone copy provides a Community Cloud entrypoint at `deployment/app.py
 
 ## Deploy
 
-A repository administrator can sign in at https://share.streamlit.io/ and authorize GitHub access to **Banggusuek/missuse-streamlit-demo**. Create an app using:
+A repository administrator can sign in at https://share.streamlit.io/ and authorize GitHub access to **Banggusuek/missuse-course-project**. Create an app using:
 
-- Repository: `Banggusuek/missuse-streamlit-demo`
+- Repository: `Banggusuek/missuse-course-project`
 - Branch: `main`
 - Main file path: `deployment/app.py`
 - Python version: 3.12
